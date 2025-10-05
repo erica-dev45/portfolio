@@ -1,0 +1,109 @@
+
+body{
+font-family: "Poppins", sans-serif;}
+
+
+.hero{
+background: HEX #F9F7E7 ;
+min-height: 100vh;
+
+}
+
+.text{
+  font-size: 1.6rem;
+  line-height: 0;
+}
+/* Container-fluid */
+
+.text-area {
+  font-weight: 700;
+  font-size: 1.5rem;
+  margin-top: 25vh; /* moves text down without squashing */
+}
+
+.hero .text-area p {
+  max-width: 650px;  /* limit width */
+  margin: 0 auto;    /* center horizontally */
+  line-height: 1.6;  /* nice readable spacing */
+  padding: 0 1rem;   /* side padding for small screens */
+}
+
+.navbar-nav, .nav-link, .navbar-brand{
+  font-weight:600;
+  font-size:1rem;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #053725;  
+}
+
+.navbar-brand{
+  font-size: 1.7rem;
+}
+
+.text-area{
+  font-weight:700;
+  font-size:1.5rem;
+  color: #053725;
+}
+header{
+  background: #FBF4EB;
+}
+
+/* About-section */
+.about-section p {
+  max-width: 700px;  /* keeps it readable */
+  margin: 0 auto;    /* centers it */
+  line-height: 1.6;  /* adds breathing space between lines */
+}
+
+.about-section{
+  background: #053725;
+}
+
+img{
+  height:200;
+  width: 200;
+}
+
+.about-section {
+  background: #053725;
+}
+
+.About{
+  color: #FBF4EB;
+}
+
+
+
+/* Skills-section */
+
+.skills-section{
+background: HEX #F9F7E7 ;
+  min-height:100vh;
+}
+
+.content-center{
+    color: #053725;
+
+}
+.intro1{
+  background: #053725;
+  color: #F9F7E7;
+}
+
+
+/* Projects-section */
+
+.Projects-section{
+  background-color: #053725;
+
+
+}
+
+.project{
+color: #F9F7E7;
+}
+.image{
+  border-radius: 50px;
+}
